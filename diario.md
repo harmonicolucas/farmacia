@@ -4,3 +4,4 @@
 - 2023-02-14: Baixar uma unidade no stock.
 - 2023-02-15: Avisar quando o stock chega a zero.
 - 2023-02-16: Rever a data usada na venda.
+- 2023-02-17: Clarificar o estado mostrado na lista.
