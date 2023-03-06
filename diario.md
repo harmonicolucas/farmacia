@@ -12,3 +12,4 @@
 - 2023-02-28: Procurar pelo nome (28/02/2023).
 - 2023-03-01: Baixar uma unidade no stock (01/03/2023).
 - 2023-03-02: Avisar quando o stock chega a zero (02/03/2023).
+- 2023-03-06: Rever a data usada na venda (06/03/2023).
