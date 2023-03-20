@@ -20,3 +20,4 @@
 - 2023-03-15: Recusar a venda fora de validade (15/03/2023).
 - 2023-03-16: Procurar pelo nome (16/03/2023).
 - 2023-03-18: Baixar uma unidade no stock (18/03/2023).
+- 2023-03-20: Avisar quando o stock chega a zero (20/03/2023).
