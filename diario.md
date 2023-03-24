@@ -23,3 +23,4 @@
 - 2023-03-20: Avisar quando o stock chega a zero (20/03/2023).
 - 2023-03-21: Rever a data usada na venda (21/03/2023).
 - 2023-03-24: Clarificar o estado mostrado na lista (24/03/2023).
+- 2023-03-24: Revisao do mesmo dia.
