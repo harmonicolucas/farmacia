@@ -29,3 +29,4 @@
 - 2023-04-04: Recusar a venda fora de validade (04/04/2023).
 - 2023-04-05: Procurar pelo nome (05/04/2023).
 - 2023-04-07: Baixar uma unidade no stock (07/04/2023).
+- 2023-04-08: Avisar quando o stock chega a zero (08/04/2023).
