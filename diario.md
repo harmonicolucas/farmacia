@@ -37,3 +37,4 @@
 - 2023-04-17: Marcar o que expira em 30 dias (17/04/2023).
 - 2023-04-19: Recusar a venda fora de validade (19/04/2023).
 - 2023-04-24: Procurar pelo nome (24/04/2023).
+- 2023-04-25: Baixar uma unidade no stock (25/04/2023).
