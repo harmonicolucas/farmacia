@@ -68,3 +68,4 @@
 - 2023-06-19: Avisar quando o stock chega a zero (19/06/2023).
 - 2023-06-22: Rever a data usada na venda (22/06/2023).
 - 2023-06-26: Clarificar o estado mostrado na lista (26/06/2023).
+- 2023-06-26: Revisao do mesmo dia.
