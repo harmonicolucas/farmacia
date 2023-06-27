@@ -69,3 +69,4 @@
 - 2023-06-22: Rever a data usada na venda (22/06/2023).
 - 2023-06-26: Clarificar o estado mostrado na lista (26/06/2023).
 - 2023-06-26: Revisao do mesmo dia.
+- 2023-06-27: Registar o stock de cada medicamento (27/06/2023).
