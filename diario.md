@@ -70,3 +70,4 @@
 - 2023-06-26: Clarificar o estado mostrado na lista (26/06/2023).
 - 2023-06-26: Revisao do mesmo dia.
 - 2023-06-27: Registar o stock de cada medicamento (27/06/2023).
+- 2023-06-28: Marcar o que expira em 30 dias (28/06/2023).
