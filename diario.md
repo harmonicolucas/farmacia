@@ -76,3 +76,4 @@
 - 2023-07-04: Baixar uma unidade no stock (04/07/2023).
 - 2023-07-06: Avisar quando o stock chega a zero (06/07/2023).
 - 2023-07-07: Rever a data usada na venda (07/07/2023).
+- 2023-07-08: Clarificar o estado mostrado na lista (08/07/2023).
