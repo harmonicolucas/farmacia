@@ -84,3 +84,4 @@
 - 2023-07-20: Procurar pelo nome (20/07/2023).
 - 2023-07-23: Baixar uma unidade no stock (23/07/2023).
 - 2023-07-25: Avisar quando o stock chega a zero (25/07/2023).
+- 2023-07-27: Rever a data usada na venda (27/07/2023).
