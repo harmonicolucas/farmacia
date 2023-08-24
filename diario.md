@@ -96,3 +96,4 @@
 - 2023-08-16: Rever a data usada na venda (16/08/2023).
 - 2023-08-20: Clarificar o estado mostrado na lista (20/08/2023).
 - 2023-08-20: Revisao do mesmo dia.
+- 2023-08-24: Registar o stock de cada medicamento (24/08/2023).
