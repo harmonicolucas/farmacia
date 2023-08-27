@@ -97,3 +97,4 @@
 - 2023-08-20: Clarificar o estado mostrado na lista (20/08/2023).
 - 2023-08-20: Revisao do mesmo dia.
 - 2023-08-24: Registar o stock de cada medicamento (24/08/2023).
+- 2023-08-27: Marcar o que expira em 30 dias (27/08/2023).
