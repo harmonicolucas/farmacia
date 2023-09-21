@@ -111,3 +111,4 @@
 - 2023-09-15: Procurar pelo nome (15/09/2023).
 - 2023-09-17: Baixar uma unidade no stock (17/09/2023).
 - 2023-09-18: Avisar quando o stock chega a zero (18/09/2023).
+- 2023-09-21: Rever a data usada na venda (21/09/2023).
