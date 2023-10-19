@@ -131,3 +131,4 @@
 - 2023-10-16: Avisar quando o stock chega a zero (16/10/2023).
 - 2023-10-18: Rever a data usada na venda (18/10/2023).
 - 2023-10-19: Clarificar o estado mostrado na lista (19/10/2023).
+- 2023-10-19: Revisao do mesmo dia.
