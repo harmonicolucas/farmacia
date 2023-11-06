@@ -144,3 +144,4 @@
 - 2023-11-02: Registar o stock de cada medicamento (02/11/2023).
 - 2023-11-04: Marcar o que expira em 30 dias (04/11/2023).
 - 2023-11-05: Recusar a venda fora de validade (05/11/2023).
+- 2023-11-06: Procurar pelo nome (06/11/2023).
