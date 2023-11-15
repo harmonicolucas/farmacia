@@ -150,3 +150,4 @@
 - 2023-11-13: Rever a data usada na venda (13/11/2023).
 - 2023-11-14: Clarificar o estado mostrado na lista (14/11/2023).
 - 2023-11-14: Revisao do mesmo dia.
+- 2023-11-15: Registar o stock de cada medicamento (15/11/2023).
