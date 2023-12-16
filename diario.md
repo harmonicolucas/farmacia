@@ -169,3 +169,4 @@
 - 2023-12-11: Clarificar o estado mostrado na lista (11/12/2023).
 - 2023-12-11: Revisao do mesmo dia.
 - 2023-12-13: Registar o stock de cada medicamento (13/12/2023).
+- 2023-12-16: Marcar o que expira em 30 dias (16/12/2023).
