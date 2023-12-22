@@ -173,3 +173,4 @@
 - 2023-12-18: Recusar a venda fora de validade (18/12/2023).
 - 2023-12-20: Procurar pelo nome (20/12/2023).
 - 2023-12-21: Baixar uma unidade no stock (21/12/2023).
+- 2023-12-22: Avisar quando o stock chega a zero (22/12/2023).
