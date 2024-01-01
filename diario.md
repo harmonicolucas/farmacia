@@ -176,3 +176,4 @@
 - 2023-12-22: Avisar quando o stock chega a zero (22/12/2023).
 - 2023-12-25: Rever a data usada na venda (25/12/2023).
 - 2024-01-01: Clarificar o estado mostrado na lista (01/01/2024).
+- 2024-01-01: Revisao do mesmo dia.
