@@ -182,3 +182,4 @@
 - 2024-01-05: Recusar a venda fora de validade (05/01/2024).
 - 2024-01-06: Procurar pelo nome (06/01/2024).
 - 2024-01-09: Baixar uma unidade no stock (09/01/2024).
+- 2024-01-10: Avisar quando o stock chega a zero (10/01/2024).
