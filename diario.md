@@ -184,3 +184,4 @@
 - 2024-01-09: Baixar uma unidade no stock (09/01/2024).
 - 2024-01-10: Avisar quando o stock chega a zero (10/01/2024).
 - 2024-01-11: Rever a data usada na venda (11/01/2024).
+- 2024-01-13: Clarificar o estado mostrado na lista (13/01/2024).
