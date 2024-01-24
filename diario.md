@@ -187,3 +187,4 @@
 - 2024-01-13: Clarificar o estado mostrado na lista (13/01/2024).
 - 2024-01-13: Revisao do mesmo dia.
 - 2024-01-21: Registar o stock de cada medicamento (21/01/2024).
+- 2024-01-24: Marcar o que expira em 30 dias (24/01/2024).
