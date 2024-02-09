@@ -195,3 +195,4 @@
 - 2024-02-05: Rever a data usada na venda (05/02/2024).
 - 2024-02-07: Clarificar o estado mostrado na lista (07/02/2024).
 - 2024-02-07: Revisao do mesmo dia.
+- 2024-02-09: Registar o stock de cada medicamento (09/02/2024).
