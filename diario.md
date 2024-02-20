@@ -201,3 +201,4 @@
 - 2024-02-15: Procurar pelo nome (15/02/2024).
 - 2024-02-18: Baixar uma unidade no stock (18/02/2024).
 - 2024-02-19: Avisar quando o stock chega a zero (19/02/2024).
+- 2024-02-20: Rever a data usada na venda (20/02/2024).
