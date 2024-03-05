@@ -208,3 +208,4 @@
 - 2024-02-28: Marcar o que expira em 30 dias (28/02/2024).
 - 2024-03-01: Recusar a venda fora de validade (01/03/2024).
 - 2024-03-04: Procurar pelo nome (04/03/2024).
+- 2024-03-05: Baixar uma unidade no stock (05/03/2024).
