@@ -216,3 +216,4 @@
 - 2024-03-14: Registar o stock de cada medicamento (14/03/2024).
 - 2024-03-17: Marcar o que expira em 30 dias (17/03/2024).
 - 2024-03-20: Recusar a venda fora de validade (20/03/2024).
+- 2024-03-21: Procurar pelo nome (21/03/2024).
