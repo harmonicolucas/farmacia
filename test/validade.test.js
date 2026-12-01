@@ -1,4 +1,6 @@
-var lib = require("./logic.js");
+require("../src/dominio/datas.js");
+require("../src/dados/medicamentos.js");
+var lib = require("../src/dominio/estoque.js");
 
 function assert(cond, message) {
   if (!cond) {
@@ -13,6 +15,7 @@ assert(lib.medicineStatus(lib.searchMedicines(shop, "Vitamina")[0], "2026-12-01"
 assert(lib.sellMedicine(shop, "ibuprofeno", "2026-12-01").ok === false, "expired");
 assert(lib.sellMedicine(shop, "amoxicilina", "2026-12-01").ok === false, "empty");
 assert(lib.sellMedicine(shop, "paracetamol", "2026-12-01").ok, "sell");
-assert(lib.daysUntil("2026-12-20", "2026-12-01") === 19, "days");
+assert(globalThis.daysUntil("2026-12-20", "2026-12-01") === 19, "days");
+assert(lib.porValidade(shop)[0].id === "ibuprofeno", "oldest expiry first");
 
 if (!process.exitCode) console.log("farmacia ok");

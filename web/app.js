@@ -1,13 +1,5 @@
 var shop = createPharmacy(MEDICINES);
 var message = document.getElementById("message");
-
-function todayISO() {
-  var now = new Date();
-  var month = String(now.getMonth() + 1).padStart(2, "0");
-  var day = String(now.getDate()).padStart(2, "0");
-  return now.getFullYear() + "-" + month + "-" + day;
-}
-
 var LABELS = {
   ok: "Valido",
   "a-expirar": "Expira em breve",
@@ -19,7 +11,9 @@ function render() {
   var today = todayISO();
   var list = document.getElementById("list");
   list.textContent = "";
-  searchMedicines(shop, document.getElementById("q").value).forEach(function (med) {
+  var query = document.getElementById("q").value;
+  var rows = query ? searchMedicines(shop, query) : porValidade(shop);
+  rows.forEach(function (med) {
     var status = medicineStatus(med, today);
     var item = document.createElement("li");
     var name = document.createElement("strong");
